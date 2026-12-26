@@ -1,0 +1,177 @@
+:root {
+  color-scheme: light;
+  --bg: #f7f7f5;
+  --surface: #ffffff;
+  --ink: #1c1c1a;
+  --muted: #64645f;
+  --line: #e3e3de;
+  --accent: #245c4f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 0.2em;
+}
+
+.wrap {
+  width: min(100% - 40px, 720px);
+  margin: 0 auto;
+}
+
+.site-header {
+  padding: 28px 0;
+}
+
+.site-header .wrap {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.brand {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.site-nav a {
+  margin-left: 20px;
+  font-size: 0.9rem;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.site-nav a:hover {
+  color: var(--accent);
+}
+
+main {
+  padding: 24px 0 64px;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 48px 44px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+h1 {
+  margin: 0 0 20px;
+  font-size: 2rem;
+  line-height: 1.45;
+  letter-spacing: 0.01em;
+}
+
+h2 {
+  margin: 40px 0 10px;
+  font-size: 1.08rem;
+  line-height: 1.6;
+}
+
+p {
+  margin: 0 0 16px;
+}
+
+.lead {
+  font-size: 1.05rem;
+  color: var(--ink);
+}
+
+.meta {
+  margin: 0 0 32px;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.note {
+  margin-top: 40px;
+  padding: 18px 20px;
+  background: #f1f5f3;
+  border-radius: 10px;
+  font-size: 0.92rem;
+}
+
+.note p:last-child {
+  margin-bottom: 0;
+}
+
+.contact {
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+
+.contact p:last-child {
+  margin-bottom: 0;
+}
+
+.site-footer {
+  padding: 8px 0 40px;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+.site-footer .wrap {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.site-footer a {
+  color: var(--muted);
+}
+
+ul {
+  padding-left: 1.3em;
+  margin: 0 0 16px;
+}
+
+li + li {
+  margin-top: 4px;
+}
+
+@media (max-width: 600px) {
+  .card {
+    padding: 32px 24px;
+  }
+
+  h1 {
+    font-size: 1.55rem;
+  }
+
+  .site-header .wrap {
+    align-items: center;
+  }
+}
